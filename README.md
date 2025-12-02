@@ -1,1 +1,7 @@
 # R2-Retrotransposon-Workflow
+
+Scripts associated with the paper 'Lineage-Specific Evolution, Structural Diversity, and Activity of R2 Retrotransposons in Animals': https://doi.org/10.1101/2025.05.05.652312
+
+<img width="940" height="788" alt="Untitled design (2)" src="https://github.com/user-attachments/assets/71397627-d875-4abd-8342-0c9ad893829c" />
+
+Overview of the R2 discovery pipeline. A sensitive online BLASTN and TBLASTN search was used to find the presence of R2s in the species of interest. Based on the outcome of the search, the R2 was either categorised as full-length or flagged for follow-up using the truncated/misassembled pipeline. Species were removed from further analysis if there is no significant match to R2s. For a truncated or misassembled R2, a subset of long reads and short reads were downloaded from the SRA database. Long reads were made into a BLASTN database to find R2-containing reads. R2-containing reads were error-corrected with short reads using Ratatosk. The error-corrected R2-containing long reads were made into a BLASTN database. Using a subset of R2 query sequences, a sensitive local BLASTN search was performed. Sequences that exceed 4200 nucleotides and contain the required 28s rRNA flanking target sites were selected for ORF translation. Finally, the R2 sequences that fulfil all the requirements (28S rRNA flanks, ORFs, domains) were categorised as full-length R2s.
